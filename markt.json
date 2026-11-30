@@ -1,17 +1,17 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-11-29",
+  "bijgewerkt": "2026-11-30",
   "marktdatum": "2026-11-27",
   "punten": [
     {
       "kop": "Aandelen Verenigde Staten",
-      "tekst": "Het is weekend: de beurzen zijn dicht en de cijfers hieronder zijn de slotstanden van vrijdag 27 november (halve handelsdag in de VS). Wall Street steeg sterk: S&P 500 7.297 (+1,6%), Nasdaq 24.130 (+2,3%), Dow 50.775 (+1,2%), Russell 2000 +1,7%. Over de hele week steeg de S&P 500 5,6% (beste week sinds april 2025), de Nasdaq 6,7% en de Dow 5,5% (beste week sinds oktober 2022); de week ervoor daalden de S&P 500 en de Dow ongeveer 8%. De volatiliteitsindex VIX daalde 11% naar 23,8. Beleggers kochten zwaar gedaalde AI-aandelen terug: de halfgeleiderindex steeg 4,7%, SanDisk 16%; alle sectoren sloten hoger. Toch staan de S&P 500 en de Nasdaq op koers voor de slechtste novembermaand sinds 2008, onder meer door zorgen over strengere AI-regels na de Democratische winst bij de tussentijdse verkiezingen en de verwachting dat het rentebeleid streng blijft (Reuters). S&P Global Ratings zette de kredietbeoordeling van Nvidia op negatieve kredietwatch (BigGo). Volgende week: dinsdag 1 december de inflatie in de eurozone (verwacht 4,0%) en de Amerikaanse ISM-index voor de industrie; vrijdag 4 december het Amerikaanse banenrapport (verwacht +90.000 banen, werkloosheid 4,1%; in oktober +165.000); daarna de Fed-vergadering op 8 en 9 december. De markt rekent op een verhoging met 0,25 procentpunt; Fed-bestuurder Waller pleit voor 0,50. Ook leggen Salesforce en Marvell cijfers voor en getuigt Nvidia-topman Huang voor het Amerikaanse Congres (Reuters, CMC Markets). Let op: de herstelweek volgt op een zeer zware week, en de volatiliteit blijft hoog.",
+      "tekst": "Maandagochtend 30 november: de Amerikaanse en Europese beurzen zijn nog niet open en de cijfers hieronder zijn de slotstanden van vrijdag 27 november (halve handelsdag in de VS). Wall Street steeg sterk: S&P 500 7.297 (+1,6%), Nasdaq 24.130 (+2,3%), Dow 50.775 (+1,2%), Russell 2000 +1,7%. Over de hele week steeg de S&P 500 5,6% (beste week sinds april 2025), de Nasdaq 6,7% en de Dow 5,5% (beste week sinds oktober 2022); de week ervoor daalden de S&P 500 en de Dow ongeveer 8%. De volatiliteitsindex VIX daalde 11% naar 23,8. Beleggers kochten zwaar gedaalde AI-aandelen terug: de halfgeleiderindex steeg 4,7%, SanDisk 16%; alle sectoren sloten hoger. Toch staan de S&P 500 en de Nasdaq op koers voor de slechtste novembermaand sinds 2008, onder meer door zorgen over strengere AI-regels na de Democratische winst bij de tussentijdse verkiezingen en de verwachting dat het rentebeleid streng blijft (Reuters). S&P Global Ratings zette de kredietbeoordeling van Nvidia op negatieve kredietwatch (BigGo). Vandaag is de laatste beursdag van november; de Dow moet boven 51.770 sluiten om het verlies over de maand uit te wissen (24/7 Wall St). Deze week: dinsdag 1 december de inflatie in de eurozone (verwacht 4,0%) en de Amerikaanse ISM-index voor de industrie; vrijdag 4 december het Amerikaanse banenrapport (verwacht +90.000 banen, werkloosheid 4,1%; in oktober +165.000); daarna de Fed-vergadering op 8 en 9 december. De markt rekent op een verhoging met 0,25 procentpunt; Fed-bestuurder Waller pleit voor 0,50. Ook leggen Salesforce en Marvell cijfers voor en getuigt Nvidia-topman Huang voor het Amerikaanse Congres (Reuters, CMC Markets). Let op: de herstelweek volgt op een zeer zware week, en de volatiliteit blijft hoog.",
       "bron": "Bigdata.com (marktgegevens FMP, slot 27-11-2026), Reuters en Yahoo Finance 27-11-2026, BigGo 27-11-2026, CMC Markets 27-11-2026"
     },
     {
       "kop": "Aandelen Europa, Azië en Brazilië",
-      "tekst": "Europa sloot vrijdag hoger: STOXX Europe 600 644 (+1,1%; week +1,1%), DAX 25.441 (+0,9%), Euro Stoxx 50 +1,2%, AEX 1.097 (+1,2%), FTSE 100 +0,8%, CAC 40 +0,6%. Azië steeg vrijdag ook: KOSPI 4.916 (+4,3%), Nikkei 58.711 en Hang Seng 22.695; India daalde 0,8%. De dagpercentages voor Nikkei, Hang Seng en Taiwan spreken elkaar in de bron tegen, daarom noem ik die niet. De Bovespa in Brazilië staat 7,2% hoger in een week (176.573); de oorzaak heb ik niet kunnen verifiëren.",
-      "bron": "Bigdata.com (marktgegevens FMP, 27 en 28-11-2026)"
+      "tekst": "Europa sloot vrijdag hoger (maandag nog niet open): STOXX Europe 600 644 (+1,1%; week +2,9%), DAX 25.441 (+0,9%), Euro Stoxx 50 +1,2%, AEX 1.097 (+1,2%), FTSE 100 +0,8%, CAC 40 +0,6%. Azië steeg maandagochtend verder in het spoor van de chiprally op Wall Street: KOSPI 5.154 (+4,9%, weer boven de 5.000), Taiwan 41.120 (+4,6%), Nikkei 59.960 (+2,1%), Hang Seng 22.884 (+0,8%) en India +0,9%. De Bovespa in Brazilië staat 5,9% hoger in een week (176.573); de oorzaak heb ik niet kunnen verifiëren.",
+      "bron": "Bigdata.com (marktgegevens FMP, 27 en 30-11-2026)"
     },
     {
       "kop": "Sectoren en stijlen (VS, 1 maand)",
@@ -30,8 +30,8 @@
     },
     {
       "kop": "Obligaties, olie, goud en valuta",
-      "tekst": "De Amerikaanse tienjaarsrente sloot vrijdag op ongeveer 4,94% (2 jaar 4,69%, 30 jaar 5,33%) en steeg dus na de lage stand van woensdag. Brent kost in het weekend 90,84 dollar (week −0,6%; maand −19,9%; dit jaar +49%), WTI 83,33 (dit jaar +44%). Goud staat op 3.669 dollar (week +3,0%; dit jaar −16,4%) en zilver op 43,70 dollar. Bitcoin staat op ongeveer 59.500 dollar (maand −23%). De euro is 1,09 dollar waard (dit jaar −6,9%).",
-      "bron": "Bigdata.com (marktgegevens FMP, 27 en 29-11-2026)"
+      "tekst": "De Amerikaanse tienjaarsrente sloot vrijdag op ongeveer 4,94% (2 jaar 4,69%, 30 jaar 5,33%) en steeg dus na de lage stand van woensdag. Brent kost maandagochtend 92,06 dollar (week −2,7%; maand −18,8%; dit jaar +51%), WTI 84,26 (dit jaar +46%). Goud staat op 3.695 dollar (week +4,5%; dit jaar −15,8%) en zilver op 44,77 dollar (week +11,8%). Bitcoin staat op ongeveer 59.900 dollar (maand −23%). De euro is 1,09 dollar waard (dit jaar −7,1%).",
+      "bron": "Bigdata.com (marktgegevens FMP, 27 en 30-11-2026)"
     },
     {
       "kop": "Sparen",
@@ -40,8 +40,8 @@
     }
   ],
   "etfs": {
-    "datum": "2026-11-27",
-    "uitleg": "Mijn verwachting voor de komende 12 maanden, vergeleken met de brede wereldindex (MSCI World): fondsen die waarschijnlijk beter presteren, of minder slecht als de markt verder daalt. Uitgangspunt is de situatie van nu: verkoop in chips en AI, hogere rente (verhoging ECB verwacht in december, Fed-verhoging gevreesd), inflatie van 3 tot 4% en een hoge olieprijs. Herbeoordeeld op 2 november na de uitverkoop in chips en AI van 30 oktober: de lijst blijft ongewijzigd. Gezondheidszorg is dit jaar al 19% gestegen (VS-sector), dus nu instappen is deels achter de koers aanlopen. De olieprijs staat een maand later bijna 20% lager op hoop dat de Iran-oorlog eindigt: het energiefonds heeft daardoor een zwakkere onderbouwing en staat alleen nog met lage overtuiging in de lijst. Op 27 november staat de Nasdaq (vrijdag +2,3%) 5% lager dan een maand geleden en technologie 11% lager; de fondsen met lage schommeling en hoge kwaliteit sluiten daar het best bij aan, ook al daalt in zo'n markt vrijwel alles mee. De lijst blijft ongewijzigd. Wekelijks herbeoordeeld op 23 november, na de zwaarste beursweek sinds april 2025: de lijst blijft ongewijzigd. Fondsen met lage schommeling (vrijdag +2,1 procentpunt boven de S&P 500) en met hoge kwaliteit deden het in de uitverkoop het best, en dat past bij de keuze; de energieverwachting blijft laag. Na zo'n scherpe daling is een herstel net zo goed mogelijk, dus ik pas de lijst niet aan op één week. Consumentenstaples (+3,7% in een maand) en nutsbedrijven passen bij het huidige beeld, maar zijn al gestegen; ze komen pas in de lijst na controle van ISIN, kosten en omvang. Volgende herbeoordeling: maandag 30 november. Het zijn verwachtingen, geen zekerheden. Er is geen overlap met je huidige bezit (wereld, Europa, opkomende landen, small cap, value en chips).",
+    "datum": "2026-11-30",
+    "uitleg": "Mijn verwachting voor de komende 12 maanden, vergeleken met de brede wereldindex (MSCI World): fondsen die waarschijnlijk beter presteren, of minder slecht als de markt verder daalt. Uitgangspunt is de situatie van nu: verkoop in chips en AI, hogere rente (verhoging ECB verwacht in december, Fed-verhoging gevreesd), inflatie van 3 tot 4% en een hoge olieprijs. Herbeoordeeld op 2 november na de uitverkoop in chips en AI van 30 oktober: de lijst blijft ongewijzigd. Gezondheidszorg is dit jaar al 19% gestegen (VS-sector), dus nu instappen is deels achter de koers aanlopen. De olieprijs staat een maand later ongeveer 19% lager op hoop dat de Iran-oorlog eindigt: het energiefonds heeft daardoor een zwakkere onderbouwing en staat alleen nog met lage overtuiging in de lijst. Op 27 november staat de Nasdaq (vrijdag +2,3%) 5% lager dan een maand geleden en technologie 11% lager; de fondsen met lage schommeling en hoge kwaliteit sluiten daar het best bij aan, ook al daalt in zo'n markt vrijwel alles mee. De lijst blijft ongewijzigd. Wekelijks herbeoordeeld op 23 november, na de zwaarste beursweek sinds april 2025: de lijst blijft ongewijzigd. Fondsen met lage schommeling (vrijdag +2,1 procentpunt boven de S&P 500) en met hoge kwaliteit deden het in de uitverkoop het best, en dat past bij de keuze; de energieverwachting blijft laag. Na zo'n scherpe daling is een herstel net zo goed mogelijk, dus ik pas de lijst niet aan op één week. Consumentenstaples (+3,7% in een maand) en nutsbedrijven passen bij het huidige beeld, maar zijn al gestegen; ze komen pas in de lijst na controle van ISIN, kosten en omvang. Wekelijks herbeoordeeld op 30 november, na de sterkste beursweek sinds april 2025: de lijst blijft ongewijzigd. In het herstel bleven fondsen met lage schommeling (vrijdag 0,6 procentpunt) en met hoge kwaliteit (0,4 punt) achter bij de S&P 500, zoals bij een scherp herstel te verwachten is; dat is geen reden om de lijst na één week aan te passen. Volgende herbeoordeling: maandag 7 december. Het zijn verwachtingen, geen zekerheden. Er is geen overlap met je huidige bezit (wereld, Europa, opkomende landen, small cap, value en chips).",
     "lijst": [
       {
         "naam": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
@@ -87,7 +87,7 @@
         "verwachting": "minder slecht",
         "overtuiging": "middel",
         "thema": "VS gezondheidszorg",
-        "reden": "Weinig overlap met de chip- en AI-cyclus en een minder conjunctuurgevoelige vraag. De VS-sector steeg 7,6% in drie maanden en 19% dit jaar; een farmaceut als UCB verhoogde op 22 oktober zijn omzetverwachting.",
+        "reden": "Weinig overlap met de chip- en AI-cyclus en een minder conjunctuurgevoelige vraag. De VS-sector steeg 8,0% in drie maanden en 19% dit jaar; een farmaceut als UCB verhoogde op 22 oktober zijn omzetverwachting.",
         "risico": "Prijsdruk op medicijnen in de VS en uitschieters per bedrijf (Moderna −17% op 22 oktober); de sector is al flink gestegen.",
         "bron": "Bigdata.com (marktgegevens FMP, slot 27-11-2026), Saxo 23-10-2026"
       },
@@ -111,9 +111,9 @@
         "verwachting": "beter",
         "overtuiging": "laag",
         "thema": "VS energiesector",
-        "reden": "Brent staat op 90,84 dollar (dit jaar +49%, maar in een maand 19,9% lager) en brandstof is in Nederland 27,2% duurder dan een jaar geleden. Energie beschermt tegen verdere inflatie; de sector staat de afgelopen maand 11,9% lager.",
-        "risico": "De stijging (dit jaar +38%) zit grotendeels al in de koers en de olieprijs zakt nu snel op hoop dat de Iran-oorlog eindigt (Brent −19,9% in een maand); kleiner fonds.",
-        "bron": "Bigdata.com (marktgegevens FMP, 27 en 29-11-2026), CBS 13-10-2026"
+        "reden": "Brent staat op 92,06 dollar (dit jaar +51%, maar in een maand 18,8% lager) en brandstof is in Nederland 27,2% duurder dan een jaar geleden. Energie beschermt tegen verdere inflatie; de sector staat de afgelopen maand 11,9% lager.",
+        "risico": "De stijging (dit jaar +38%) zit grotendeels al in de koers en de olieprijs zakt nu snel op hoop dat de Iran-oorlog eindigt (Brent −18,8% in een maand); kleiner fonds.",
+        "bron": "Bigdata.com (marktgegevens FMP, 27 en 30-11-2026), CBS 13-10-2026"
       }
     ]
   },
