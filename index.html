@@ -4007,6 +4007,27 @@ function nettoMarginaal(bestaandBrutoJaar, extraBrutoJaar, naAOW, datum, metExtr
   function verwijderMutatie(id) {
     setMutaties(prev => prev.filter(m => m.id !== id));
   }
+  // Verwijderen vanuit het overzicht: bij een herhaalpost kies je tussen alleen deze ene boeking of de
+  // hele reeks. Een enkele boeking komt in "uitgesloten" te staan en wordt dan overgeslagen; verwijder
+  // je de eerste boeking, dan schuift de startdatum door naar de volgende boeking.
+  function verwijderBoeking(bron, b) {
+    const iso = datumTekstLokaal(b.datum);
+    const herhaalt = (bron.frequentie || "eenmalig") !== "eenmalig";
+    if (!herhaalt) { verwijderMutatie(bron.id); return; }
+    const alleenDeze = window.confirm(`Alleen de boeking van ${fmtDate(b.datum)} verwijderen?\n\nOK = alleen deze ene boeking\nAnnuleren = naar de keuze voor de hele reeks`);
+    if (!alleenDeze) {
+      if (window.confirm(`De hele reeks "${bron.label}" verwijderen (alle herhalingen)?`)) verwijderMutatie(bron.id);
+      return;
+    }
+    setMutaties(prev => prev.flatMap(m => {
+      if (m.id !== bron.id) return [m];
+      const uitgesloten = [...(Array.isArray(m.uitgesloten) ? m.uitgesloten : []), iso];
+      const rest = mutatieBoekingen({ ...m, uitgesloten }, new Date(2100, 0, 1));
+      if (!rest.length) return [];
+      const nieuweStart = datumTekstLokaal(rest[0].datum);
+      return [{ ...m, uitgesloten: uitgesloten.filter(d => d > nieuweStart), datum: nieuweStart }];
+    }));
+  }
   function voegMutatieToe() {
     if (!nieuweMutLabel.trim() || !nieuweMutBedrag || !nieuweMutDatum) return;
     // Een ingetypt minteken telt als opname; anders bepaalt de knop "+ bijboeking / − opname" het teken.
@@ -4285,8 +4306,9 @@ function nettoMarginaal(bestaandBrutoJaar, extraBrutoJaar, naAOW, datum, metExtr
     };
     let cursor = new Date(start);
     let teller = 0;
+    const uitgesloten = Array.isArray(m.uitgesloten) ? m.uitgesloten : [];
     while (cursor <= eind && cursor <= totDatum && teller < 600) {
-      rijen.push({
+      if (!uitgesloten.includes(datumTekstLokaal(cursor))) rijen.push({
         datum: new Date(cursor),
         bedrag: indexedValue(bedragBasis, indexPct, cursor),
         label: m.label,
@@ -7952,7 +7974,7 @@ function extraBrutoNettoPerMaand(bestaandBrutoMaand, extraBrutoMaand, naAOW, atD
     className: "font-mono text-xs uppercase tracking-widest bg-slate-700/60 border border-slate-500 rounded-full px-3 py-1"
   }, "peildatum ", fmtDate(PEILDATUM)), /*#__PURE__*/React.createElement("span", {
     className: "w-full text-xs text-slate-400 no-print"
-  }, "App-versie ", "30-11-2026 · 21:46")), /*#__PURE__*/React.createElement("p", {
+  }, "App-versie ", "30-11-2026 · 21:49")), /*#__PURE__*/React.createElement("p", {
     className: "mt-2 text-slate-300 text-sm max-w-2xl"
   }, "Bedragen zijn nominaal per peildatum, tenzij een indexatiepercentage is ingevuld. Alle basisbedragen zijn zelf aanpasbaar bij \"Basisgegevens\"." + (actieveTab === "fiscaliteit" ? " Alle aannames staan onderaan bij \"Aannames & beperkingen\". Bij het openen checkt dit bestand automatisch vier fiscale kerncijfers (zie bovenaan) — bij een afwijking wordt er niets automatisch aangepast, dat blijft een bewuste stap." : "")), /*#__PURE__*/React.createElement("div", {
     className: "mt-4 flex flex-wrap gap-2 items-center no-print"
@@ -10147,8 +10169,9 @@ menuOpen && React.createElement("div",{className:"mt-2 bg-white border border-sl
       className: "w-20 border border-slate-300 rounded px-1 py-0.5 font-mono text-xs text-right"
     }) : /*#__PURE__*/React.createElement(React.Fragment, null, b.bedrag < 0 ? "-" : "+", euro(Math.abs(Math.round(b.bedrag))))), /*#__PURE__*/React.createElement("td", {
       className: "py-1 text-right pl-2 whitespace-nowrap font-semibold"
-    }, euro(Math.round(b.saldo)), bewerkbaar && /*#__PURE__*/React.createElement("button", {
-      onClick: () => verwijderMutatie(bron.id),
+    }, euro(Math.round(b.saldo)), bron && /*#__PURE__*/React.createElement("button", {
+      onClick: () => verwijderBoeking(bron, b),
+      title: "Verwijderen (bij een herhaling: alleen deze boeking of de hele reeks)",
       className: "text-rose-600 px-1"
     }, "✕"), b.stortingItemId && /*#__PURE__*/React.createElement("button", {
       onClick: () => { if (window.confirm(`Deze storting van ${euro(Math.abs(Math.round(b.bedrag)))} niet van Sparen Rabo afboeken? Het deposito zelf blijft staan.`)) zetStortingUitRabo(b.stortingItemId, false); },
